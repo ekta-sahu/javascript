@@ -1,3 +1,6 @@
+// forEach :- executes a function for every element of an array, does not return a new array.
+// mainly used for performing actions like printing or logging values.
+
 const a = ["Python", "Java", "C", "JavaScript"]
 
 // arr.forEach( function(item) {

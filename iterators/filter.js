@@ -1,3 +1,5 @@
+// filter : Returns a new array containing only elements that satisfy the condition.
+
 const a = ["Python", "Java", "C", "JavaScript"]
 
 const value = a.forEach( (item) => { // forEach does not return any value
