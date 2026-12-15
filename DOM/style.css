@@ -52,3 +52,51 @@ p {
 #secondPara {
     font-size: 5em;
 } */
+
+/* #secondPara {
+    font-size: 1vw;
+} */
+
+/* #secondPara {
+    font-size: 1vh;
+} */
+
+* {
+    margin: 10px;
+}
+
+#secondPara {
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-family:'Courier New', Courier, monospace;
+    text-transform: uppercase;
+}
+
+div {
+    background-color: lightblue;
+    padding: 5px;
+    font-size: 30px; 
+    height: 100px;
+}
+/* height = height + padding = border */
+
+.div {
+    height: 100px;
+    padding:5px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+/*  height= height */
+
+.div1 {
+    height: 400px;
+    width: 400px;
+    background-color: pink; 
+}
+
+.div2 {
+    height: 400px;
+    width: 400px;
+    background-color: lightblue;
+}
