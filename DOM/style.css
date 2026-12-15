@@ -1,0 +1,54 @@
+h1 {
+    color: white;
+    background-color: lightblue;
+}
+
+#secondHeading {
+    color: white;
+    background-color: pink;
+}
+
+.h3tag {
+    color: white;
+    background-color: lightgreen;
+}
+
+p {
+    color: crimson; 
+}
+
+#firstPara { 
+    color:lavender;
+    background-color:lightcoral;
+}
+
+.para {
+    color: lightslategray;
+    background-color: black;
+}
+
+/* px % rem em vw vh */
+
+/* body {
+    font-size: 25px;
+}
+
+#secondPara {
+    font-size: 50%;
+} */
+
+/* html {
+    font-size: 10px;
+}
+
+#secondPara {
+    font-size: 5rem;
+} */
+
+/* body {
+    font-size: 10px;
+}
+
+#secondPara {
+    font-size: 5em;
+} */
