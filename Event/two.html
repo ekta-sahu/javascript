@@ -25,8 +25,13 @@
     const changeHeading = function(){
         document.querySelector("h2").innerHTML = "Async JavaScript"
     }
-    const modification = setTimeout(changeHeading, 2000)
-    clearTimeout(modification)
+    const modification = setTimeout(changeHeading, 5000)
+    // clearTimeout(modification) // requiers reference
+
+    document.querySelector("#stop").addEventListener("click", function(){
+        clearTimeout(modification)
+        console.log("Stopped!")
+    })
 
 </script>
 </html>
