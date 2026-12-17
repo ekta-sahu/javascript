@@ -29,7 +29,7 @@ const promise_2 = new Promise(function(resolve, reject){
 
 const promise_3 = new Promise(function(resolve, reject){
     setTimeout(() => {
-        resolve({name: "Ekta", age:" 18"})
+        resolve({name: "yuji", age:"15"})
     }, 1000);
 })
 
@@ -41,7 +41,7 @@ const promise_4 = new Promise(function(resolve, reject){
     setTimeout(() => {
         let error = false
         if(!error){
-            resolve({name: "Ekta", age:" 18"})
+            resolve({name: "megumi", age:"15"})
         }else{
             reject("ERROR!")
         }  
@@ -55,3 +55,31 @@ promise_4.then((user) => {
 }).catch((error) =>{
     console.log(error)
 }).finally(() => console.log("Promise is either resolved or rejected."))
+
+//await: the await keyword pauses the execution of an async function until a Promise settles
+//(either fulfills or rejects), returning the resolved value directly. 
+
+// for promises with multiple async operations, we need multiple .then() , .catch() chain, that's
+//why we use async/await. await--> tells the program to wait for a Promise to settle before moving 
+// to the next line inside the async function.
+
+const promise_5 = new Promise(function(resolve, reject){
+    setTimeout(() => {
+        let error = false
+        if(!error){
+            resolve({name: "nobara", age:"15"})
+        }else{
+            reject("ERROR!")
+        }  
+    }, 1000);
+})
+
+async function consumePromise_5(){
+    try {
+        const response = await promise_5
+    console.log(response)
+    } catch (error) {
+        console.log(error)
+    }
+}
+consumePromise_5()
