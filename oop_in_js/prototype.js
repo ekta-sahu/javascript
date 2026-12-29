@@ -35,3 +35,11 @@ heroPowers.power()
 // functions/ arrays/ string --> Object --> Null (super prototype)
 
 heros.power()
+
+Array.prototype.heyHeros = function(){
+    console.log(`hello to all the heros`)
+}
+
+heros.heyHeros()
+
+// heroPowers.heyHeros()
